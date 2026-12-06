@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Module05 Food Ordering",
+    "slug": "module05-food-ordering",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#fff7ed"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow this app to select food images from your gallery.",
+          "cameraPermission": "Allow this app to use the camera."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow this app to use your location for delivery estimates."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#ea580c"
+        }
+      ]
+    ]
+  }
+}
